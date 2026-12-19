@@ -6,7 +6,15 @@
 > 순수 Rust + Win32 API 기반으로 개발되어 외부 런타임 없이 단일 실행 파일로 빠르게 동작합니다.
 
 - **저장소 안내**: 이 저장소는 **EZClone 공식 실행 파일 배포 전용 Public 저장소**입니다. (소스 코드는 비공개로 유지됩니다.)
-- **공식 블로그 (제작기 및 사용 가이드)**: [EZMode Labs 공식 블로그 (easymodelab.blogspot.com)](https://easymodelab.blogspot.com/)
+- **공식 블로그**: [EZMode Labs 공식 블로그 (easymodelab.blogspot.com)](https://easymodelab.blogspot.com/) · [About](https://easymodelab.blogspot.com/p/about.html)
+
+---
+
+## 공식 제작기 및 사용 가이드
+
+- [초경량 디스크 복제 툴 EZClone 제작기: 상용 툴 대신 Rust로 직접 만든 이유](https://easymodelab.blogspot.com/2026/12/ezclone-rust-disk-cloning-tool.html)
+- [EZClone 사용 가이드: 5단계 마법사 & 4단계 복제 옵션](https://easymodelab.blogspot.com/2026/12/ezclone-user-guide-5step-wizard.html)
+- [EZClone 4단계 복제 옵션 완벽 정리 & 배치파일(.bat) 자동 백업·복원 활용법](https://easymodelab.blogspot.com/2026/12/ezclone-clone-options-bat-automation.html)
 
 ---
 
