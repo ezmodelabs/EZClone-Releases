@@ -1,4 +1,4 @@
-# EZClone (by EZMode Labs)
+﻿# EZClone (by EZMode Labs)
 
 ![EZClone 메인 화면](./assets/ezclone-main.jpg)
 
@@ -20,9 +20,9 @@
 
 ## 최신 버전 다운로드
 
-- **최신 버전**: [`v1.0.261218.1446`](https://github.com/edjokaren-commits/EZClone-Releases/releases/tag/v1.0.261218.1446)
-- **전체 릴리즈 목록**: [GitHub Releases 페이지](https://github.com/edjokaren-commits/EZClone-Releases/releases)
-- **직접 다운로드**: [**EZClone_v1.0.261218.1446.zip 다운로드**](https://github.com/edjokaren-commits/EZClone-Releases/releases/download/v1.0.261218.1446/EZClone_v1.0.261218.1446.zip)
+- **최신 버전**: [`v1.0.261218.1446`](https://github.com/ezmodelabs/EZClone-Releases/releases/tag/v1.0.261218.1446)
+- **전체 릴리즈 목록**: [GitHub Releases 페이지](https://github.com/ezmodelabs/EZClone-Releases/releases)
+- **직접 다운로드**: [**EZClone_v1.0.261218.1446.zip 다운로드**](https://github.com/ezmodelabs/EZClone-Releases/releases/download/v1.0.261218.1446/EZClone_v1.0.261218.1446.zip)
 
 ### 구성 파일
 
@@ -57,7 +57,7 @@
 
 ## 빠른 시작 (사용 방법)
 
-1. 상단의 [**EZClone_v1.0.261218.1446.zip**](https://github.com/edjokaren-commits/EZClone-Releases/releases/download/v1.0.261218.1446/EZClone_v1.0.261218.1446.zip)을 다운로드하고 원하는 폴더에 압축을 해제합니다.
+1. 상단의 [**EZClone_v1.0.261218.1446.zip**](https://github.com/ezmodelabs/EZClone-Releases/releases/download/v1.0.261218.1446/EZClone_v1.0.261218.1446.zip)을 다운로드하고 원하는 폴더에 압축을 해제합니다.
 2. `just-clone-gui.exe`를 **관리자 권한으로 실행**합니다. (디스크/파티션 직접 접근을 위해 관리자 권한이 필요합니다.)
 3. 5단계 마법사 안내에 따라 **작업 모드 → 원본 → 대상 → 복제 옵션**을 선택한 뒤, 파티션 미리보기를 확인하고 **`작업 시작`**을 누릅니다.
 
@@ -73,7 +73,7 @@
 
 ## 버전 기록 (Changelog)
 
-### [v1.0.261218.1446](https://github.com/edjokaren-commits/EZClone-Releases/releases/tag/v1.0.261218.1446) (최초 공개 릴리즈)
+### [v1.0.261218.1446](https://github.com/ezmodelabs/EZClone-Releases/releases/tag/v1.0.261218.1446) (최초 공개 릴리즈)
 - Windows 10/11용 GUI(`just-clone-gui.exe`) 및 CLI(`just-clone.exe`) 최초 공개
 - 4가지 작업 모드(시스템 마이그레이션, 전체 디스크 복제, 이미지 백업/복원) 및 5단계 마법사 탑재
 - 이기종 디스크 다중 파티션 자동 크기 조절, 작업 일시정지/재개, `logs\` 자동 기록, `.bat` 내보내기 지원
