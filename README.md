@@ -1,12 +1,13 @@
-# EZClone (by EZMode Labs)
+# EZClone (by EZMODE LABS)
 
 ![EZClone 메인 화면](./assets/ezclone-main.jpg)
 
 > **Windows 10/11용 초경량 무설치 디스크 복제·마이그레이션·스마트 이미지 백업/복원 도구**  
-> 순수 Rust + Win32 API 기반으로 개발되어 외부 런타임 없이 단일 실행 파일로 빠르게 동작합니다.
+> 순수 Rust + Win32 API 기반으로 개발되어 외부 런타임 없이 빠르게 동작합니다. (GUI + CLI 2파일 ZIP 패키지)
 
+- **공식 홈페이지 (다운로드 페이지)**: [**https://ezmodelabs.github.io/EZClone-Releases/**](https://ezmodelabs.github.io/EZClone-Releases/) *(한국어/영어 지원, 최신 릴리즈·Changelog 자동 반영)*
 - **저장소 안내**: 이 저장소는 **EZClone 공식 실행 파일 배포 전용 Public 저장소**입니다. (소스 코드는 비공개로 유지됩니다.)
-- **공식 블로그**: [EZMode Labs 공식 블로그 (easymodelab.blogspot.com)](https://easymodelab.blogspot.com/) · [About](https://easymodelab.blogspot.com/p/about.html)
+- **공식 블로그**: [EZMODE LABS 공식 블로그 (easymodelab.blogspot.com)](https://easymodelab.blogspot.com/) · [About](https://easymodelab.blogspot.com/p/about.html)
 
 ---
 
@@ -20,11 +21,12 @@
 
 ## 최신 버전 다운로드
 
+- **공식 다운로드 페이지**: [https://ezmodelabs.github.io/EZClone-Releases/](https://ezmodelabs.github.io/EZClone-Releases/)
 - **최신 버전**: [`v1.1.261223.1640`](https://github.com/ezmodelabs/EZClone-Releases/releases/tag/v1.1.261223.1640) ([Latest 바로가기](https://github.com/ezmodelabs/EZClone-Releases/releases/latest))
 - **전체 릴리즈 목록**: [GitHub Releases 페이지](https://github.com/ezmodelabs/EZClone-Releases/releases)
 - **직접 다운로드**: [**EZClone_v1.1.261223.1640.zip 다운로드**](https://github.com/ezmodelabs/EZClone-Releases/releases/download/v1.1.261223.1640/EZClone_v1.1.261223.1640.zip) (약 3.33 MB / `3,490,661` bytes)
 
-### 구성 파일
+### 구성 파일 (2파일 ZIP 패키지)
 
 | 구분 | 파일명 | 크기 | 설명 |
 | :--- | :--- | :--- | :--- |
@@ -35,7 +37,7 @@
 
 ## 핵심 기능 요약
 
-1. **초경량·무설치 단일 파일 실행**  
+1. **초경량·무설치 실행**  
    별도의 .NET / VC++ 재배포 패키지나 외부 런타임이 필요 없으며, Windows PE 환경 및 저사양 산업용 PC에서도 즉시 실행됩니다.
 2. **HDClone 스타일의 5단계 마법사 & 다크 터미널 로그 콘솔**  
    `1. 작업 모드` → `2. 원본 선택` → `3. 대상 선택` → `4. 복제 옵션` → `5. 미리보기 및 실행`의 직관적인 UI와 Source/Target 카드, 파티션 레이아웃 바, 실시간 로그 콘솔(TXT/CSV 내보내기)을 제공합니다.
@@ -62,7 +64,7 @@
 
 ## 빠른 시작 (사용 방법)
 
-1. 상단의 [**EZClone_v1.1.261223.1640.zip**](https://github.com/ezmodelabs/EZClone-Releases/releases/download/v1.1.261223.1640/EZClone_v1.1.261223.1640.zip)을 다운로드하고 원하는 폴더에 압축을 해제합니다.
+1. [공식 홈페이지](https://ezmodelabs.github.io/EZClone-Releases/) 또는 [**EZClone_v1.1.261223.1640.zip**](https://github.com/ezmodelabs/EZClone-Releases/releases/download/v1.1.261223.1640/EZClone_v1.1.261223.1640.zip)에서 압축 파일을 다운로드하고 원하는 폴더에 압축을 해제합니다.
 2. `EZClone.exe`를 **관리자 권한으로 실행**합니다. (디스크/파티션 직접 접근을 위해 관리자 권한이 필요합니다.)
 3. 5단계 마법사 안내에 따라 **작업 모드 → 원본 → 대상 → 복제 옵션**을 선택한 뒤, 파티션 미리보기를 확인하고 **`작업 시작`**을 누릅니다.
 
@@ -76,7 +78,20 @@
 
 ---
 
+## 라이선스 및 이용 안내
+
+EZClone은 **EZMODE LABS**가 배포하는 **독점 프리웨어(Closed-Source Freeware)**입니다.
+
+- **허용되는 사항**: 공식 GitHub Releases를 통한 무료 다운로드·사용, 개인 PC 및 테스트 환경 활용, 공식 다운로드 페이지/릴리즈 링크 공유
+- **제한되는 사항**: 실행 파일의 무단 재배포·변조·리패키징·상업적 판매, 디컴파일/역공학, 별도 허가 없는 타 패키지 포함 배포 금지
+- **면책 조항**: 본 소프트웨어는 "있는 그대로(AS IS)" 제공되며, 디스크 작업 중 발생할 수 있는 데이터 손실이나 시스템 오류에 대해 EZMODE LABS는 책임을 지지 않습니다.  
+  © 2026 **EZMODE LABS**. All rights reserved.
+
+---
+
 ## 버전 기록 (Changelog)
+
+> 최신 버전 목록은 [공식 홈페이지(Changelog)](https://ezmodelabs.github.io/EZClone-Releases/#changelog)에서 GitHub Releases와 실시간으로 자동 동기화됩니다.
 
 ### [v1.1.261223.1640](https://github.com/ezmodelabs/EZClone-Releases/releases/tag/v1.1.261223.1640) (최신)
 - `--regenerate-ids true` 직후 대상 디스크 `BCD` 자동 재작성(`bcdboot` UEFI/BIOS 분기) 및 `bcdedit` 부팅·복구 플래그 정리(`bootstatuspolicy ignoreallfailures`, `recoveryenabled No`) 추가 — 복제 후 단독 부팅 시 `0xc0000001` 오류 방지
